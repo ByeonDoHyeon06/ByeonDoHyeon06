@@ -81,12 +81,14 @@
   <img width="49%" alt="공개 저장소 언어 분포" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByeonDoHyeon06&amp;layout=compact&amp;theme=default&amp;hide_border=true">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ByeonDoHyeon06&amp;theme=github-dark&amp;hide_border=true">
-  <img width="100%" alt="최근 GitHub 기여 활동" src="https://github-readme-activity-graph.vercel.app/graph?username=ByeonDoHyeon06&amp;theme=github-light&amp;hide_border=true">
-</picture>
+<a href="https://github.com/ByeonDoHyeon06#year-link">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <img width="100%" alt="최근 GitHub 기여 활동" src="./assets/activity-light.svg">
+  </picture>
+</a>
 
-<sub>공개 GitHub 데이터를 기반으로 외부 서비스에서 생성한 통계입니다. 언어 비율은 숙련도를 의미하지 않습니다.</sub>
+<sub>상단 통계 카드는 외부 서비스에서 생성하며, 활동 그래프는 GitHub API를 통해 매일 갱신합니다. 언어 비율은 숙련도를 의미하지 않습니다.</sub>
 
 [저장소 및 활동 내역 보기](https://github.com/ByeonDoHyeon06?tab=repositories)
 
