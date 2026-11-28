@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">Dohyeon Byeon</title><desc id="desc">Building software with intention.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#dbe0e5" stroke-width="1"/></pattern></defs>
+<rect width="960" height="300" fill="#f6f7f8"/><rect x="600" width="360" height="300" fill="url(#grid)"/>
+<path d="M600 0V300 M0 250H600" stroke="#dbe0e5" fill="none"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2" fill="#52606d"><text x="38" y="39">SOFTWARE ENGINEERING / KR</text><text x="38" y="279">DESIGN / ENGINEER / ITERATE</text></g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17202a"><text x="34" y="134" font-size="57" font-weight="700" letter-spacing="-2">Dohyeon Byeon.</text><text x="38" y="179" font-size="24" fill="#52606d">Building software with intention.</text></g>
+<g fill="none" stroke="#365b88" stroke-width="1.6"><path d="M600 208H664V112H760V176H824V80H920"/><path d="M664 208V240H856V176H920" opacity=".55"/><path d="M760 112V48H856V80" opacity=".55"/></g>
+<g fill="#f6f7f8" stroke="#365b88" stroke-width="2"><rect x="658" y="106" width="12" height="12"/><rect x="754" y="106" width="12" height="12"/><rect x="818" y="170" width="12" height="12"/><rect x="850" y="234" width="12" height="12"/><rect x="914" y="74" width="12" height="12"/></g>
+</svg>
